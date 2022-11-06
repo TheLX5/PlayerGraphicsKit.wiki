@@ -7,6 +7,8 @@ This patch was a system extracted from the [Powerup Expansion Kit](https://githu
 
 The sole purpose of this patch is to provide visual changes to the player and nothing else, this means that it will not provide tools to aid you to change hitboxes, add abilities or powerups. You may use the [Powerup Expansion Kit](https://github.com/TheLX5/PowerupExpansionKit) which has a more complete feature set which will aid you to get what you want if you know ASM or commission someone to do it for you.
 
+To get started you can go directly into the [Installation](https://github.com/TheLX5/PlayerGraphicsKit/wiki/Installation) page or if you already have it installed visit the side panel and decide where to go from there.
+
 ## External resources
 - [32x32 Player Tilemap Patch 1.5](https://www.smwcentral.net/?p=section&a=details&id=26000)
 - Smooth animations - Unreleased resource made by LMPuny
