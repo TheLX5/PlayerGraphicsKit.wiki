@@ -20,15 +20,10 @@ The graphic set can include the following files in a folder inside the `player_g
 
 The following examples are valid graphic sets:
 * Default set
-<img>
 * Complete set with animation overrides
-<img>
 * Only player graphics, useful for reskins
-<img>
 * Only player palette
-<img>
 * Only extra graphics
-<img>
 
 ### Player GFX
 WIP
