@@ -20,4 +20,7 @@ Any changes you wish to make in the future you can just go ahead and reapply thi
 
 ## Optional resources
 * [Fixed Color Data NMI Optimizer](https://www.smwcentral.net/?p=section&a=details&id=18596) is a good addition since this patch can be a bit heavy for V-Blank, some extra scanlines there are always welcome to avoid overflows (black bar at the top of the screen)
+* [Status Bar NMI Optimizer v1.1](https://www.smwcentral.net/?p=section&a=details&id=33996) is a pretty good choice if you're using the original Status Bar.
+* [DMA Queue and Block Change Optimize v1.1](https://www.smwcentral.net/?p=section&a=details&id=32849) might help a bit whenever you change blocks.
+* [Lunar Magic's "VRAM Patch" Optimization](https://www.smwcentral.net/?p=section&a=details&id=28028) might be a good addition to aid the patch above.
 * If you're using SA-1 Pack 1.40 or newer and know ASM, you might enable IRQ-as-NMI from SA-1 Pack to give yourself some extra scanlines during V-Blank at the cost of vertical resolution.
