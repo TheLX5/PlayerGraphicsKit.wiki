@@ -44,5 +44,9 @@ Setting up the feature requires putting its code under the global or powerup ani
 | `!player_extra_tile_frame` | 8-bit | Index for the tile shown on screen. |
 | `!player_extra_tile_oam` | 8-bit | OAM index for the extra tile. The final OAM address would be `$0300 + this RAM value` |
 
-## Programming animations
-WIP
+## Programming global and per powerup animations
+The patch has two methods of adding extra animations to your players: globally and per powerup. Global animations have priority over the vanilla animations so you can use these to override them with a more logically complex animation and powerup animations have priority over global ones, for cases where you want to override certain vanilla or global animations with logic that only applies to that powerup.
+
+You can find the global animations file in `player_graphics/global_animations.asm` and the powerup animations file in `player_graphics/powerup_animations.asm`.
+
+To have your animation be properly displayed you should write to `!player_pose_num` the desired tilemap value to draw.
