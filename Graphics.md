@@ -39,7 +39,19 @@ Also called "Smooth Animation". WIP.
 WIP
 
 ## Installation of graphic sets
-WIP
+Ideally you should only unzip them in the root folder of the patch, but be sure to put the graphic set inside the `player_graphics` folder.
+
+To have the patch recognize the newly added set you have to add the graphic set name into the `graphic_list.asm` file on the root folder. The format is the following:
+```
+    <number> <single space> <set name>
+```
+Example:
+```
+    0F beta_mario
+```
+This will add the graphic set named `beta_mario` in the slot 0F and will search for any folder with that name inside of the `player_graphics` folder.
+
+Do note that the set names should NOT contain any spaces in them, you're only allowed to use underscores (`_`)as special characters in your graphic sets.
 
 ## Distribution of graphic sets
-WIP
+Ideally you should only distribute the desired folder in `player_graphics`, but you could also add auxiliary files with mandatory changes, like the palette usage, custom animations, etc.
